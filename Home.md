@@ -1,1 +1,2 @@
-Welcome to the responsive-child-starter wiki!
+* [[Quick Start|Quick-Start]]
+* [[Child Themer's Guide|Child-Themers-Guide]]
