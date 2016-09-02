@@ -1,2 +1,2 @@
-* [[Quick Start|Quick-Start]]
-* [[Child Themer's Guide|Child-Themer's-Guide]]
+* [[Responsive Framework wiki|https://github.com/bu-ist/responsive-framework/wiki]]
+* [[Responsive Framework Guide on starting a new project|https://github.com/bu-ist/responsive-framework/wiki/Starting-a-New-Project]] (**recommended**)
