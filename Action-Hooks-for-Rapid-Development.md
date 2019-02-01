@@ -3,11 +3,11 @@ Launching Soon!
 # Overview
 The Responsive Child Starter theme now has built in section files for each action hook to help getting started in development.
 
-This is an example site that shows most locations where it is possible to inject content.
+Here is is an example [http://responsi.cms-devl.bu.edu/hooks/](http://responsi.cms-devl.bu.edu/hooks/) site that shows most locations where it is possible to inject content.
 
-Keep in mind that the Responsive Framework is consistently under development so for the true source of truth see the GitHub repo.
+Keep in mind that the Responsive Framework is consistently under development so for the true source of truth see the [GitHub Repo](https://github.com/bu-ist/responsive-framework/).
 
-Once you get used to seeing how these hooks work, the best source is always to look directly at the GitHub repo.
+Once you get used to seeing how these hooks work, the best source is always to look directly at the [GitHub Repo](https://github.com/bu-ist/responsive-framework/).
 
 ## Usage
 To use these hooks follow the process for creating a new child theme in the README.md file.
@@ -25,7 +25,8 @@ This allows for a quick start to HTML and CSS/SASS coding for a section in the c
 When the section is ready, ask the developer assigned to the project to move the HTML code to a normal file and add the PHP.
 
 ### Notes:
-If the action hooks are not showing here, please ask a developer to upload the responsive-child-starter theme and change the value of each hook in the $hooks array to true.
-If you see hooks that are missing please ask a developer to update the responsive-child-starter theme with the new hooks.
-If you see the need for a new hook, please see if there is an existing issue or add a new issue on the GitHub repo. https://github.com/bu-ist/responsive-framework/issues
-All action hooks are turned off by default in the responsive-child-starter theme. Turn on only the hooks required.
+
+- If the action hooks are not showing here, please ask a developer to upload the responsive-child-starter theme and change the value of each hook in the $hooks array to true.
+- If you see hooks that are missing please ask a developer to update the responsive-child-starter theme with the new hooks.
+- If you see the need for a new hook, please see if there is an existing issue or add a new issue on the GitHub repo. https://github.com/bu-ist/responsive-framework/issues
+- All action hooks are turned off by default in the responsive-child-starter theme. Turn on only the hooks required.
