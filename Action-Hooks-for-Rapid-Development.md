@@ -30,3 +30,5 @@ When the section is ready, ask the developer assigned to the project to move the
 - If you see hooks that are missing please ask a developer to update the responsive-child-starter theme with the new hooks.
 - If you see the need for a new hook, please see if there is an existing issue or add a new issue on the GitHub repo. https://github.com/bu-ist/responsive-framework/issues
 - All action hooks are turned off by default in the responsive-child-starter theme. Turn on only the hooks required.
+- If you want to see all action hooks in place while developing a child theme, change all the value to true for each hook in the $hooks array.
+- The example site has styling on the sections inserted via the hooks. There is no default styling for the sections in the child starter. It is up to the designer to locate and style the sections appropriately.
