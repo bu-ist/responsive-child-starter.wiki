@@ -1,0 +1,31 @@
+Launching Soon!
+
+# Overview
+The Responsive Child Starter theme now has built in section files for each action hook to help getting started in development.
+
+This is an example site that shows most locations where it is possible to inject content.
+
+Keep in mind that the Responsive Framework is consistently under development so for the true source of truth see the GitHub repo.
+
+Once you get used to seeing how these hooks work, the best source is always to look directly at the GitHub repo.
+
+## Usage
+To use these hooks follow the process for creating a new child theme in the README.md file.
+
+Decide what hook to use, for example r_after_opening_container_inner.
+
+In the php-dev file in the $hooks array change the value for r_after_opening_container_inner to true.
+
+Locate the corresponding file r-after-opening-container-inner.php. Notice that the file names are the same as the hook name using hyphens - instead of underscores _.
+
+In the r-after-opening-container-inner.php file add HTML code. Code CSS and SASS as usual in the css-Dev folder.
+
+This allows for a quick start to HTML and CSS/SASS coding for a section in the correct place within the theme.
+
+When the section is ready, ask the developer assigned to the project to move the HTML code to a normal file and add the PHP.
+
+### Notes:
+If the action hooks are not showing here, please ask a developer to upload the responsive-child-starter theme and change the value of each hook in the $hooks array to true.
+If you see hooks that are missing please ask a developer to update the responsive-child-starter theme with the new hooks.
+If you see the need for a new hook, please see if there is an existing issue or add a new issue on the GitHub repo. https://github.com/bu-ist/responsive-framework/issues
+All action hooks are turned off by default in the responsive-child-starter theme. Turn on only the hooks required.
