@@ -81,7 +81,7 @@ When the section is ready, ask the developer assigned to the project to move the
 
 ### Notes:
 
-- If the action hooks are not showing here, please ask a developer to upload the responsive-child-starter theme and change the value of each hook in the $hooks array to true.
+- If the action hooks are not showing on the example site, please ask a developer to upload the responsive-child-starter theme and change the value of each hook in the $hooks array to true.
 - If you see hooks that are missing please ask a developer to update the responsive-child-starter theme with the new hooks.
 - If you see the need for a new hook, please see if there is an existing issue or add a new issue on the GitHub repo. https://github.com/bu-ist/responsive-framework/issues
 - All action hooks are turned off by default in the responsive-child-starter theme. Turn on only the hooks required.
