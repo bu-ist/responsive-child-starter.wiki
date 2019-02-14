@@ -22,8 +22,8 @@ In the `php-dev` file in the `$hooks` array change the value for `r_after_openi
 		'r_before_opening_wrapper'          => false,
 		'r_after_opening_wrapper'           => false,
 		'r_before_opening_container_outer'  => false,
-		'r_after_opening_container_outer'   => true,
-		'r_before_opening_container_inner'  => false,
+		'r_after_opening_container_outer'   => false,
+		'r_before_opening_container_inner'  => true,
 		'r_after_opening_container_inner'   => false,
 ```
 
