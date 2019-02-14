@@ -29,6 +29,14 @@ In the `php-dev` file in the `$hooks` array change the value for `r_after_openi
 
 Locate the corresponding file `r-after-opening-container-inner.php`. Notice that the file names are the same as the hook name using hyphens - instead of underscores _.
 
+```
+PHP-DEV/
+   ...
+   r-after-opening-body-tag.php
+   r-after-opening-container-inner.php
+   ...
+```
+
 In the `r-after-opening-container-inner.php` file add HTML code. Code CSS and SASS as usual in the css-Dev folder.
 
 This allows for a quick start to HTML and CSS/SASS coding for a section in the correct place within the theme.
