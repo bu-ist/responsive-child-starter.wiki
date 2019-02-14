@@ -14,7 +14,7 @@ To use these hooks follow the process for creating a new child theme in the READ
 
 Decide what hook to use, for example `r_after_opening_container_inner`.
 
-In the php-dev file in the $hooks array change the value for r_after_opening_container_inner to true.
+In the `php-dev` file in the `$hooks` array change the value for `r_after_opening_container_inner` to true.
 
 Locate the corresponding file `r-after-opening-container-inner.php`. Notice that the file names are the same as the hook name using hyphens - instead of underscores _.
 
