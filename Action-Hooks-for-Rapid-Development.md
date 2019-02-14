@@ -16,6 +16,17 @@ Decide what hook to use, for example `r_after_opening_container_inner`.
 
 In the `php-dev` file in the `$hooks` array change the value for `r_after_opening_container_inner` to true.
 
+```
+	$hooks = array(
+		// Branding hooks.
+		'r_before_opening_wrapper'          => false,
+		'r_after_opening_wrapper'           => false,
+		'r_before_opening_container_outer'  => false,
+		'r_after_opening_container_outer'   => true,
+		'r_before_opening_container_inner'  => false,
+		'r_after_opening_container_inner'   => false,
+```
+
 Locate the corresponding file `r-after-opening-container-inner.php`. Notice that the file names are the same as the hook name using hyphens - instead of underscores _.
 
 In the `r-after-opening-container-inner.php` file add HTML code. Code CSS and SASS as usual in the css-Dev folder.
