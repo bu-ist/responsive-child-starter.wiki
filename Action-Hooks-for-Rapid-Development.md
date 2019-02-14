@@ -39,6 +39,42 @@ PHP-DEV/
 
 In the `r-after-opening-container-inner.php` file add HTML code. Code CSS and SASS as usual in the css-Dev folder.
 
+Before
+```
+<?php
+/**
+ * This is a file stub for rapid development.
+ *
+ * Replace the HTML below for rapid development.
+ *
+ * The filename corresponds to the action hook.
+ *
+ * @package responsive-child-starter
+ */
+
+global $hook_messages; // Global OK will only be used in development stage.
+echo wp_kses_post( $hook_messages['r_after_opening_container_inner'] );
+
+```
+
+After
+
+```
+<?php
+/**
+ * This is a file stub for rapid development.
+ *
+ * Replace the HTML below for rapid development.
+ *
+ * The filename corresponds to the action hook.
+ *
+ * @package responsive-child-starter
+ */
+?>
+
+<h1>HTML Markup goes here</h1>
+```
+
 This allows for a quick start to HTML and CSS/SASS coding for a section in the correct place within the theme.
 
 When the section is ready, ask the developer assigned to the project to move the HTML code to a normal file and add the PHP.
