@@ -12,13 +12,13 @@ Once you get used to seeing how these hooks work, the best source is always to l
 ## Usage
 To use these hooks follow the process for creating a new child theme in the README.md file.
 
-Decide what hook to use, for example r_after_opening_container_inner.
+Decide what hook to use, for example `r_after_opening_container_inner`.
 
 In the php-dev file in the $hooks array change the value for r_after_opening_container_inner to true.
 
-Locate the corresponding file r-after-opening-container-inner.php. Notice that the file names are the same as the hook name using hyphens - instead of underscores _.
+Locate the corresponding file `r-after-opening-container-inner.php`. Notice that the file names are the same as the hook name using hyphens - instead of underscores _.
 
-In the r-after-opening-container-inner.php file add HTML code. Code CSS and SASS as usual in the css-Dev folder.
+In the `r-after-opening-container-inner.php` file add HTML code. Code CSS and SASS as usual in the css-Dev folder.
 
 This allows for a quick start to HTML and CSS/SASS coding for a section in the correct place within the theme.
 
