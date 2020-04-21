@@ -30,4 +30,4 @@ In your new repository, you will need to update the theme metadata so that it ma
 
 Tower will now recognize the additional files added to the folder. "Working Copy" should have a number next to it (roughly 20-70). When your ready to commit, click "Stage All" and type "Initial Commit" for your Commit Subject and click Commit.
 
-Last step: Push your changes! When you're ready to release it to the world, request a deploy.
+Last step: Push your changes! When you're ready to release it to the world, request a deploy using the deploy workflow in the #interactive-design Slack channel.
