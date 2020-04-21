@@ -25,3 +25,9 @@ In your new repository, you will need to update the theme metadata so that it ma
 - [ ] Run `grunt build` to compile your Sass and Javascript files
 - [ ] Make sure you're pulling in the newest version of Foundation. Use the
  [newest release](https://github.com/bu-ist/responsive-foundation/releases).
+
+### Commit and push
+
+Tower will now recognize the additional files added to the folder. "Working Copy" should have a number next to it (roughly 20-70). When your ready to commit, click "Stage All" and type "Initial Commit" for your Commit Subject and click Commit.
+
+Last step: Push your changes! When you're ready to release it to the world, request a deploy.
