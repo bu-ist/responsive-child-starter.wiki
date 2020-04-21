@@ -1,13 +1,15 @@
-Launching Soon!
+The Responsive Child Starter theme has built in section files for each action hook to help you get started in development. When you enable action hooks, you can quickly see where it's possible to add content throughout the site, and add your own HTML in - even if you're not a PHP developer.
 
-# Overview
-The Responsive Child Starter theme now has built in section files for each action hook to help getting started in development.
+## Why
 
-Here is is an example [http://responsi.cms-devl.bu.edu/hooks/](http://responsi.cms-devl.bu.edu/hooks/) site that shows most locations where it is possible to inject content.
+## Some things to know
 
-Keep in mind that the Responsive Framework is consistently under development so for the true source of truth see the [GitHub Repo](https://github.com/bu-ist/responsive-framework/).
-
-Once you get used to seeing how these hooks work, the best source is always to look directly at the [GitHub Repo](https://github.com/bu-ist/responsive-framework/).
+- Because our parent theme, Responsive Framework, is under active development, the best source of truth for available action hooks is in the [Responsive Framework GitHub Repo](https://github.com/bu-ist/responsive-framework/).
+- If you see hooks that are missing, please ask a developer to update the this starter theme with the new hooks.
+- These section files are intended for initial development purposes only, and should be replaced with stable backend code before deploying to live/staging.
+- If you see the need for a new hook, please see if there is an existing issue or add a new issue on the GitHub repo. https://github.com/bu-ist/responsive-framework/issues
+- All action hooks are turned off by default in the responsive-child-starter theme. Turn on only the hooks required.
+- The example site has styling on the sections inserted via the hooks. There is no default styling for the sections in the child starter. It is up to the designer to locate and style the sections appropriately.
 
 ## Usage
 To use these hooks follow the process for creating a new child theme in the README.md file.
@@ -78,15 +80,6 @@ After
 This allows for a quick start to HTML and CSS/SASS coding for a section in the correct place within the theme.
 
 When the section is ready, ask the developer assigned to the project to move the HTML code to a normal file and add the PHP.
-
-### Notes:
-
-- If the action hooks are not showing on the example site, please ask a developer to upload the responsive-child-starter theme and change the value of each hook in the $hooks array to true.
-- If you see hooks that are missing please ask a developer to update the responsive-child-starter theme with the new hooks.
-- If you see the need for a new hook, please see if there is an existing issue or add a new issue on the GitHub repo. https://github.com/bu-ist/responsive-framework/issues
-- All action hooks are turned off by default in the responsive-child-starter theme. Turn on only the hooks required.
-- If you want to see all action hooks in place while developing a child theme, change all the value to true for each hook in the $hooks array.
-- The example site has styling on the sections inserted via the hooks. There is no default styling for the sections in the child starter. It is up to the designer to locate and style the sections appropriately.
 
 ### Using PHP-DEV templates
 
