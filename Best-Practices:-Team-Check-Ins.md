@@ -1,3 +1,5 @@
+_Note: This is a proposed process, and is still under review._
+
 ## Sample checklist for team check-ins
 
 ### Review the task list and completion in Smartsheets
