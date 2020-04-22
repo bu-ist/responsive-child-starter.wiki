@@ -1,0 +1,16 @@
+### Get Started
+
+- [Set up a new custom theme](https://github.com/bu-ist/responsive-child-starter/wiki/Set-up-a-new-custom-theme)
+- [Install development dependencies](https://github.com/bu-ist/responsive-child-starter/wiki/Install-development-dependencies)
+- [Set up Github Projects](https://github.com/bu-ist/responsive-child-starter/wiki/Set-up-Github-Projects)
+
+### Our Process
+- [Github Issues](https://github.com/bu-ist/responsive-child-starter/wiki/Best-Practices:-Github-Issues)
+- [Github Projects](https://github.com/bu-ist/responsive-child-starter/wiki/Best-Practices:-Github-Projects)
+- [Smartsheets](https://github.com/bu-ist/responsive-child-starter/wiki/Best-Practices:-Smartsheets)
+
+### Development
+- [Action Hooks](https://github.com/bu-ist/responsive-child-starter/wiki/Action-Hooks-for-Rapid-Development)
+
+### After Launch
+- [Versioning](https://github.com/bu-ist/responsive-child-starter/wiki/Versioning)
