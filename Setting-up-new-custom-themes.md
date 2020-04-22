@@ -6,7 +6,7 @@ A developer can start a new repository for you using this repository as a templa
 
 ## Creative Director: Set up the Github Project
 
-- [ ] Set up a new Github Project for the repository
+- [ ] Set up a [new Github Project](https://github.com/bu-ist/responsive-child-starter/wiki/Setting-up-Github-Projects) for the repository
 - [ ] Update the README.md file to add any missing information and start the project
 
 Work is now ready to begin.
