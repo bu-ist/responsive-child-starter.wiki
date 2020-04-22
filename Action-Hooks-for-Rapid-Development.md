@@ -1,6 +1,13 @@
-The Responsive Child Starter theme has built in section files for each action hook to help you get started in development. When you enable action hooks, you can quickly see where it's possible to add content throughout the site, and add your own HTML in - even if you're not a PHP developer.
+The Responsive Child Starter theme has built in section files for each action hook to help you get started in development. When you enable action hooks, you can quickly see where it's possible to inject content outside the content area sitewide, and add your own HTML in - even if you're not a PHP developer.
 
-## Why
+## Quick Start
+
+1. Add the following to **functions.php**: 
+   * `define( 'RESPONSIVE_ENABLE_ALL_DEV_HOOKS', true );`
+1. Identify the hook you'd like to use - for example, `r_after_opening_container_inner`
+1. Find the matching template part in the **php-dev folder**: `php-dev/r_after_opening_container_inner.php`
+1. Write your HTML in the template part
+1. Once you've decided which hooks to use, you can limit the number of hooks which show and remove the constant to turn all hooks on from step one.
 
 ## Some things to know
 
@@ -9,12 +16,12 @@ The Responsive Child Starter theme has built in section files for each action ho
 - These section files are intended for initial development purposes only, and should be replaced with stable backend code before deploying to live/staging.
 - If you see the need for a new hook, please see if there is an existing issue or add a new issue on the GitHub repo. https://github.com/bu-ist/responsive-framework/issues
 - All action hooks are turned off by default in the responsive-child-starter theme. Turn on only the hooks required.
-- The example site has styling on the sections inserted via the hooks. There is no default styling for the sections in the child starter. It is up to the designer to locate and style the sections appropriately.
+- There are no default styles for action hooks and sections - those are up to you to provide.
 
-## Usage
-To use these hooks follow the process for creating a new child theme in the README.md file.
+## Limit the hooks that show
+It's likely that you don't want every hook to show at once after you decide which hooks to use. Once you know what hooks you're using, it's easy to limit them so that only the hooks you want to use show on the page.
 
-Decide what hook to use, for example `r_after_opening_container_inner`.
+Decide what hooks to use, for example `r_after_opening_container_inner`.
 
 In the `php-dev` file in the `$hooks` array change the value for `r_after_opening_container_inner` to true.
 
@@ -85,8 +92,7 @@ When the section is ready, ask the developer assigned to the project to move the
 
 This starter theme has been setup with a section for every action hook, and an
 add_action to activate every action hook in responsive-framework.
-The intent is to provide a quick and easy way for designers to add HTML and CSS
-code as it will appear on the eventual live site.
+
 
 These templates are meant for use for rapid HTML and CSS development only. Any
 code added to these templates must be moved to production ready templates by a
