@@ -6,6 +6,7 @@
 
 ### Our Process
 - [Github Issues](https://github.com/bu-ist/responsive-child-starter/wiki/Best-Practices:-Github-Issues)
+- [Github Milestones](https://github.com/bu-ist/responsive-child-starter/wiki/Best-Practices:-Github-Milestones)
 - [Github Projects](https://github.com/bu-ist/responsive-child-starter/wiki/Best-Practices:-Github-Projects)
 - [Smartsheets](https://github.com/bu-ist/responsive-child-starter/wiki/Best-Practices:-Smartsheets)
 
