@@ -4,39 +4,40 @@ The Responsive Child Starter theme has built in section files for each action ho
 
 1. Add the following to **functions.php**: 
    * `define( 'RESPONSIVE_ENABLE_ALL_DEV_HOOKS', true );`
-1. Identify the hook you'd like to use - for example, `r_after_opening_container_inner`
-1. Find the matching template part in the **php-dev folder**: `php-dev/r_after_opening_container_inner.php`
-1. Write your HTML in the template part
-1. Once you've decided which hooks to use, you can [limit the hooks which show](https://github.com/bu-ist/responsive-child-starter/wiki/Action-Hooks-for-Rapid-Development#limit-which-hooks-show) and remove the constant to turn all hooks on from step one.
+1. [Identify the hook you'd like to use](#identify-the-best-hook-to-use) - for example, `r_after_opening_container_inner`
+1. [Find the matching template part](#find-the-matching-template-part) in the **php-dev folder**: `php-dev/r_after_opening_container_inner.php`
+   * _Note: The hooks use `_` underscores and the filenames use `-`, but are otherwise
+identical._
+1. [Write your HTML](#add-your-html) in the template part
+1. Once you've decided which hooks to use, you can [limit the hooks which show](#limit-which-hooks-show) and remove the constant to turn all hooks on from step one
+1. [Finalize your code for launch](#before-launch)
 
 ## Some things to know
 
 - Because our parent theme, Responsive Framework, is under active development, the best source of truth for available action hooks is in the [Responsive Framework GitHub Repo](https://github.com/bu-ist/responsive-framework/).
-- If you see hooks that are missing, please ask a developer to update the this starter theme with the new hooks.
+   - If you see hooks that are missing, please [create an issue in this repo](https://github.com/bu-ist/responsive-child-starter/issues/new) to update the starter theme with the missing hooks.
 - These section files are intended for initial development purposes only, and should be replaced with stable backend code before deploying to live/staging.
-- If you see the need for a new hook, please see if there is an existing issue or add a new issue on the GitHub repo. https://github.com/bu-ist/responsive-framework/issues
+- If you see the need for a new hook, please [create an issue in the Responsive Framework repo](https://github.com/bu-ist/responsive-framework/issues).
 - All action hooks are turned off by default in the responsive-child-starter theme. Turn on only the hooks required.
 - There are no default styles for action hooks and sections - those are up to you to provide.
 
-## Limit which hooks show
-You probably don't want every hook to show once you've decide which hooks to use. Luckily, it's easy to limit these so that only the hooks you want to use show on the page.
+## Usage
+### Identify the best hook to use
 
-Decide what hooks to use, for example `r_after_opening_container_inner`.
+When you [enable all hooks](#quick-start), it might be tough to tell which hook at first to use. Below, several hooks show at once, and our example hook, `r_after_opening_container_inner`, is circled in red.
 
-In the `php-dev` file in the `$hooks` array change the value for `r_after_opening_container_inner` to true.
+<img width="700" style="margin-bottom: 60px;" alt="Screen Shot 2020-04-22 at 10 13 08 AM" src="https://user-images.githubusercontent.com/1828613/79992785-f38d6900-8481-11ea-94c1-03e82217b656.png">
 
-```
-	$hooks = array(
-		// Branding hooks.
-		'r_before_opening_wrapper'          => false,
-		'r_after_opening_wrapper'           => false,
-		'r_before_opening_container_outer'  => false,
-		'r_after_opening_container_outer'   => false,
-		'r_before_opening_container_inner'  => true,
-		'r_after_opening_container_inner'   => false,
-```
+We can easily see that we want the `r_after_opening_container_inner` because it shows in a different spot than the other hooks on this page, above the title. But what if we were deciding between `r_after_opening_container_outer` and `r_before_opening_container_inner`?
 
-Locate the corresponding file `r-after-opening-container-inner.php`. Notice that the file names are the same as the hook name using hyphens - instead of underscores _.
+The best thing to do is use the inspector to look at the HTML to see exactly where each of these lands in the HTML. This will help you decide which hook is best to use. Below, the hook on the page and the matching HTML are circled in red to illustrate this.
+
+<img width="956" alt="Screen Shot 2020-04-22 at 10 18 47 AM" src="https://user-images.githubusercontent.com/1828613/79993448-c55c5900-8482-11ea-9e02-4f862c390b6c.png">
+
+
+### Find the matching template part
+
+Locate the corresponding file `r-after-opening-container-inner.php`. Notice that the file names are the same as the hook name using hyphens - instead of underscores _.
 
 ```
 PHP-DEV/
@@ -45,8 +46,9 @@ PHP-DEV/
    r-after-opening-container-inner.php
    ...
 ```
+## Add your HTML
 
-In the `r-after-opening-container-inner.php` file add HTML code. Code CSS and SASS as usual in the css-Dev folder.
+In the `r-after-opening-container-inner.php` file add HTML code. Code CSS and SASS as usual in the css-Dev folder.
 
 Before
 ```
@@ -88,29 +90,30 @@ This allows for a quick start to HTML and CSS/SASS coding for a section in the c
 
 When the section is ready, ask the developer assigned to the project to move the HTML code to a normal file and add the PHP.
 
-### Using PHP-DEV templates
+### Limit which hooks show
+You probably don't want every hook to show once you've decide which hooks to use. Luckily, it's easy to limit these so that only the hooks you want to use show on the page.
 
-This starter theme has been setup with a section for every action hook, and an
-add_action to activate every action hook in responsive-framework.
+Decide what hooks to use, for example `r_after_opening_container_inner`.
 
+In [`php-dev/dev-functions.php`](https://github.com/bu-ist/responsive-child-starter/blob/develop/php-dev/dev-functions.php), find the `$hooks` array and change the value for `r_after_opening_container_inner` to `true`.
 
-These templates are meant for use for rapid HTML and CSS development only. Any
-code added to these templates must be moved to production ready templates by a
-developer prior to launch.
+```
+	$hooks = array(
+		// Branding hooks.
+		'r_before_opening_wrapper'          => false,
+		'r_after_opening_wrapper'           => false,
+		'r_before_opening_container_outer'  => false,
+		'r_after_opening_container_outer'   => false,
+		'r_before_opening_container_inner'  => true,
+		'r_after_opening_container_inner'   => false,
+```
 
-The following must be deleted before going live:
+### Before launch
 
-* In the theme `functions.php` file
+This feature is intended for development purposes only, and should not be used in production. The following must be deleted before going live:
+
+* In **functions.php**:
   * require_once 'php-dev/dev-functions.php';
   * add_filter( 'after_setup_theme', 'dev_sections' );
-* The entire `php-dev` folder.
-
-To add HTML to a specific hook find the corresponding hook name in the $hooks
-array and change it's value to `true`. Add HTML sample code to the corresponding
-file in the `php-dev` folder.
-
-Note: The hooks use `_` underscores and the filenames use `-`, and are otherwise
-identical.
-
-Note: To see all current hooks visit
-[Responsive Framework](https://github.com/bu-ist/responsive-framework)
+  * `define( 'RESPONSIVE_ENABLE_ALL_DEV_HOOKS', true );`
+* The entire `php-dev` folder
