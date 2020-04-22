@@ -7,7 +7,7 @@ The Responsive Child Starter theme has built in section files for each action ho
 1. Identify the hook you'd like to use - for example, `r_after_opening_container_inner`
 1. Find the matching template part in the **php-dev folder**: `php-dev/r_after_opening_container_inner.php`
 1. Write your HTML in the template part
-1. Once you've decided which hooks to use, you can limit the number of hooks which show and remove the constant to turn all hooks on from step one.
+1. Once you've decided which hooks to use, you can [limit the hooks which show](https://github.com/bu-ist/responsive-child-starter/wiki/Action-Hooks-for-Rapid-Development#limit-which-hooks-show) and remove the constant to turn all hooks on from step one.
 
 ## Some things to know
 
