@@ -8,6 +8,7 @@ We use Smartsheets for **high-level tracking of project progress**. What's that 
   * Wireframes
   * Mockups
   * High-level features 
+* Important notes for client relations, such as how to translate client requests when they use the wrong or potentially confusing terminology in a very predictable and consistent way
 
 ## How is Smartsheets different from Github?
 
