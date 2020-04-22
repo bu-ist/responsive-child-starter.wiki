@@ -1,3 +1,4 @@
+_Note: This is a proposed process, and is still under review._
 
 ## What do we use Smartsheets for?
 We use Smartsheets for **high-level tracking of project progress**. What's that mean? It means you can find the following types of information in a project's Smartsheet:
