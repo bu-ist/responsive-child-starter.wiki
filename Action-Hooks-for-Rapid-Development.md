@@ -18,8 +18,8 @@ The Responsive Child Starter theme has built in section files for each action ho
 - All action hooks are turned off by default in the responsive-child-starter theme. Turn on only the hooks required.
 - There are no default styles for action hooks and sections - those are up to you to provide.
 
-## Limit the hooks that show
-It's likely that you don't want every hook to show at once after you decide which hooks to use. Once you know what hooks you're using, it's easy to limit them so that only the hooks you want to use show on the page.
+## Limit which hooks show
+You probably don't want every hook to show once you've decide which hooks to use. Luckily, it's easy to limit these so that only the hooks you want to use show on the page.
 
 Decide what hooks to use, for example `r_after_opening_container_inner`.
 
