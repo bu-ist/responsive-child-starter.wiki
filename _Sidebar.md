@@ -10,7 +10,7 @@
 - [Github Projects](https://github.com/bu-ist/responsive-child-starter/wiki/Best-Practices:-Github-Projects)
 - [Smartsheets](https://github.com/bu-ist/responsive-child-starter/wiki/Best-Practices:-Smartsheets)
 
-### Development
+### Features
 - [Action Hooks](https://github.com/bu-ist/responsive-child-starter/wiki/Action-Hooks-for-Rapid-Development)
 
 ### After Launch
