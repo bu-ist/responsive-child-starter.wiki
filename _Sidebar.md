@@ -12,6 +12,4 @@
 
 ### Features
 - [Action Hooks](https://github.com/bu-ist/responsive-child-starter/wiki/Action-Hooks-for-Rapid-Development)
-
-### After Launch
 - [Versioning](https://github.com/bu-ist/responsive-child-starter/wiki/Versioning)
