@@ -1,6 +1,12 @@
 _Note: This is a proposed process, and is still under review._
+## Quick tips
 
-## Labels
+* Our labeling system is flexible. Add the labels that make sense for your project!
+* Use [the standard](#the-design-system) where possible: the standard label, the standard group, the standard color scheme.
+* Ensure you always have **one label from each group** on your issues. 
+* If you aren't sure how to organize something, leave it **unlabeled**. This makes it easy to find and discuss at your next team meeting.
+
+## Our labels
 
 We base our label structure on the fine principles proposed [here](https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63). We start with groups of labels for the following:
 
