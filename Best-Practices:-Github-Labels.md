@@ -18,9 +18,9 @@ Each label group has a color scheme and is always prefixed with the group name a
 
 ![Screen Shot 2020-04-23 at 5 05 39 PM](https://user-images.githubusercontent.com/1828613/80149472-b8c02980-8584-11ea-8038-56bc0184e137.png)
 
-We tie certain colors, such as red, to the groups of information that match closest: t
-* **Red:** the Blocked status, and the Priority group, as in "hey, stop! This is important."
-* **Yellow:** the Needs Review status, and the Needs group, as in "Hey, quick warning - this needs feedback from someone still"
+We tie certain colors, such as red, to the groups of information that match closest: 
+* **Red:** the Blocked status, and the Priority group, as in "Hey, stop! This is important."
+* **Yellow:** the Needs Review status, and the Needs group, as in "Hey, quick warning - this needs feedback from someone still."
 * **Green:** the Ready for Work status, and the To Do group, as in "Go go go!"
 * **Blue:** the Type labels, which help us understand how to track our time. Blue is for billing!
 
