@@ -10,6 +10,8 @@ We base our label structure on the fine principles proposed [here](https://mediu
 - **Priority:** How important is this task? You can choose anything from Critical (prevents launch) to Not Addressing.
 - **Needs:** Who are the stakeholders for this task - the people it affects? These are the people that _need_ to be looped in, whether they work on the task, or need to provide feedback on it. 
 
+You can see an example of these labels in practice in the [Responsive Foundation repository](https://github.com/bu-ist/responsive-foundation/issues).
+
 ### The design system
 
 Each label group has a color scheme and is always prefixed with the group name and a certain emoji that represents that group except for Status, which uses the traffic light colors to quickly communicate whether you can stop, proceed with caution, or go on a task.
