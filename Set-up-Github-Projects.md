@@ -3,8 +3,8 @@
 - Start new project
 - Name it [Your Project Name] Status
 - Select "Automated Kanban" as the project template
-- Add two new columns with no preset: "Prioritized" and "Ready for Release"
-- Rename the first column, "To Do", to "Inbox"
+- Add a new columns with no preset: "Ready for Release"
+- Rename the first column, "To Do", to "Prioritized"
 - Rename the last column, "Complete", to "Released"
 
 ## See an example
