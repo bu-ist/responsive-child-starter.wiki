@@ -1,12 +1,7 @@
 ## Quick start
 
-- Start new project
-- Name it [Your Project Name] Status
-- Select "Automated Kanban" as the project template
-- Rename the first column, "To Do", to "Prioritized"
-- Rename the last column, "Complete", to "Ready for Review"
-- Add a new column to the end, "Released"
+- Copy the [template board](https://github.com/bu-ist/responsive-child-starter/projects/2) using [Github's instructions](https://help.github.com/en/github/managing-your-work-on-github/copying-a-project-board)
+- Fill in the high level direction
+- Get the team started!
 
-## See an example
 
-![start new project](https://user-images.githubusercontent.com/1828613/79881599-65e94500-83bf-11ea-9db5-84424a87911c.gif)
