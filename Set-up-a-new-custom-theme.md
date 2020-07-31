@@ -20,10 +20,14 @@ You can start a new repository for your custom theme using this repository as a 
 
 <img width="1028" alt="Screen Shot 2020-04-21 at 10 25 53 AM" src="https://user-images.githubusercontent.com/1828613/79877969-e0fc2c80-83ba-11ea-90c2-2139f3172a4c.png">
 
+**Important:** For Github Label Manager Plus to import and commit labels, you will need to make the repository public for a short period of time. Just change the visibility back to Private when you're done importing labels.
+
 ### Set up the project
 
 - [ ] Set up a [new Github Project](https://github.com/bu-ist/responsive-child-starter/wiki/set-up-Github-Projects) for the repository
+- [ ] Import labels using Github Label Manager Plus.
 - [ ] Update the README.md file in the repository to add any missing information and start the project
+- [ ] If this is client work, go to Settings and change the repository visibility to Private.
 
 Once this is done, the designer and developer can begin using issues to track ideas and requirements.
 
