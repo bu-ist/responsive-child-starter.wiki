@@ -3,6 +3,7 @@
 - [Set up a new custom theme](https://github.com/bu-ist/responsive-child-starter/wiki/Set-up-a-new-custom-theme)
 - [Install development dependencies](https://github.com/bu-ist/responsive-child-starter/wiki/Install-development-dependencies)
 - [Set up Github Projects](https://github.com/bu-ist/responsive-child-starter/wiki/Set-up-Github-Projects)
+- [Import Labels](https://github.com/bu-ist/responsive-child-starter/wiki/Import-Labels)
 
 ### Our Process
 - [Github Labels](https://github.com/bu-ist/responsive-child-starter/wiki/Best-Practices:-Github-Labels)
