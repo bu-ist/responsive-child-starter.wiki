@@ -28,7 +28,7 @@ When the workflow is complete, you'll see new labels in your repository.
 
 ### Delete unnecessary labels
 
-Delete the following unnecessary labels:
+Delete the following unnecessary labels by going to Issues > Labels in the repository:
 
 * documentation
 * good first issue
