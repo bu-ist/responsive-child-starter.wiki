@@ -1,35 +1,37 @@
-You can use [GitHub Label Manager Plus](https://badwaterbay.com/app/github-label-manager-plus/) to import labels to your new repository.
-
-## Requirements
-* A [GitHub personal access token](https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token)
-* Your repository needs to be public for the import process to work. You can switch the repository visibility back to private when you're done.
+You can use Github Actions to import labels to your new repository.
 
 ## How to Import Labels
 
-### Test Your Connection
+### Ensure the action is available
 
-* Go to [GitHub Label Manager Plus](https://badwaterbay.com/app/github-label-manager-plus/)
-* Enter `bu-ist` as the repository owner
-* Enter your new repository under Repository. `r-cityco` is being used as an example.
-* Enter your username
-* Enter your [GitHub personal access token](https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token)
-* Click List Labels to test your connection
+After using this repository as a template, you can visit the Actions tab in your repository to run the Github Label Importer action.
 
-![Screen Shot 2020-07-31 at 10 54 48 AM](https://user-images.githubusercontent.com/1828613/89048002-341c3e80-d31d-11ea-8a12-378877db6454.png)
-![Screen Shot 2020-07-31 at 10 56 04 AM](https://user-images.githubusercontent.com/1828613/89048190-7d6c8e00-d31d-11ea-85fe-29a79a7647b5.png)
+If you did not use this repository as a template, or the action is missing, you can also copy the `.github` folder from this repository to your repository, commit it, and push the changes to your repository to see the action.
 
-### Edit and Import Labels
+### Run the action
 
-Now that you know you can connect successfully, it's time to copy the labels from Responsive Foundation.
+Visit the actions tab, then click Github Label Importer, Run Workflow, and Run Workflow from develop.
 
-* Go to Copy from an Existing Repository
-* Enter `bu-ist` as the repository owner
-* Enter `responsive-foundation` as the repository
-* Click Copy Labels. This will give you a chance to review all labels.
-* Delete any labels you don't want (usually the stuff at the bottom).
-* When you're happy with your changes, click the green "Commit changes" button to commit changes to your new repository.
-* Don't forget to change visibility back to private if the work is client work!
+<img width="2005" alt="Screen Shot 2021-08-09 at 10 58 23 AM" src="https://user-images.githubusercontent.com/1828613/128728703-ce18756a-c366-4691-b2a8-ddd17cd15b38.png">
 
-![Screen Shot 2020-07-31 at 10 56 23 AM](https://user-images.githubusercontent.com/1828613/89048705-30d58280-d31e-11ea-811a-1e6eb5ccdeb0.png)
+### Watch progress
 
-![Screenshot_2020-07-31 GitHub Label Manager Plus Badwater Bay](https://user-images.githubusercontent.com/1828613/89048652-1ef3df80-d31e-11ea-8e50-e3152bc9e4f0.png)
+You can see progress by going to All Workflows.
+
+<img width="2007" alt="Screen Shot 2021-08-09 at 10 58 45 AM" src="https://user-images.githubusercontent.com/1828613/128728852-228b0d3e-56d2-4126-88aa-98e7cb74d46a.png">
+
+### View the updated labels
+
+When the workflow is complete, you'll see new labels in your repository.
+
+<img width="1594" alt="Screen Shot 2021-08-09 at 11 07 09 AM" src="https://user-images.githubusercontent.com/1828613/128729007-8432352f-cab7-4082-ba3d-729027c4d609.png">
+
+### Delete unnecessary labels
+
+Delete the following unnecessary labels:
+
+* documentation
+* good first issue
+* help wanted
+* invalid
+* question
