@@ -5,7 +5,7 @@ CSS and JavaScript available.
 
 ## How to update the version in your theme
 
-1. Choose the correct branch. If you are creating a release, please use Git-Flow now to start your release branch. See below for details.
+1. Choose the correct branch. If you are creating a release, please use Git-Flow now to start your release branch. See ["Do I need to create a release?"](#do-i-need-to-create-a-release) for details.
 1. Change the version number in `package.json`. Use the current version number as a starting point. Here are some examples of how you would change the version in a theme if the current version was `1.0.9`.
    * **If the change is a bug fix:** Add one to the last number. In the above example, the new version would be `1.0.10`.
    * **If the change is a new feature which does not affect existing features:** Add one to the middle number and set the last number to 0. In the above example, the new version would be `1.1.0`.
