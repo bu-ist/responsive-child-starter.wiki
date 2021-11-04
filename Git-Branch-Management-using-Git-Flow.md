@@ -1,0 +1,1 @@
+This will describe how to use Git Flow
