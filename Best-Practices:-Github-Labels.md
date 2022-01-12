@@ -1,4 +1,10 @@
 _Note: This is a proposed process, and is still under review._
+
+Notes and feedback:
+* A plugin label (such as those on r3-law) could be really helpful.
+* The type labels are really important to us.
+* It is okay to add the labels as you need them. You don't need to add them all at once. Could you add them when you're reviewing tickets in sprint planning?
+
 ## Quick tips
 
 * Our labeling system is flexible. Add the labels that make sense for your project!
