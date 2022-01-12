@@ -3,7 +3,9 @@ _Note: This is a proposed process, and is still under review._
 Notes and feedback:
 * A plugin label (such as those on r3-law) could be really helpful.
 * The type labels are really important to us.
-* It is okay to add the labels as you need them. You don't need to add them all at once. Could you add them when you're reviewing tickets in sprint planning?
+* It is okay to add the labels as you need them. 
+* You don't need to tag labels all at once. Add them when you're reviewing tickets in sprint planning?
+* We need to add blocks as a label.
 
 ## Quick tips
 
