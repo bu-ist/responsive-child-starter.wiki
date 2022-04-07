@@ -98,3 +98,13 @@ Interactive Design uses a simplified version of Git Flow. The diagram above prov
 | After your code review, bump the version just before merging. <ul><li>Update the version number in `packages.json`</li><li>Run `grunt version`</li><li>Run `grunt build`</li><li>Update `CHANGELOG.md` with a summary of the feature updates.</li><li>Commit and push your changes.</li></ul> | Screenshot in progress |
 | Github Actions will kick in and check for a version bump and an entry in the changelog. | ![PR Checks for Version Bump and Changelog](https://user-images.githubusercontent.com/593434/140568578-412d8181-c064-4b86-861d-57931c867d78.png) |
 | After the PR has been approved, another Github action will create a `dev-` prefixed tag based on the updated version number. | ![Releases Page](https://user-images.githubusercontent.com/593434/140568579-46a4f336-788d-4162-ae3a-67a86fbc6277.png) |
+
+### Create a Release for Deploy
+
+| Step  | Screenshot |
+| ------------- | ------------- |
+| Create a Pull request from `develop` to `main` | |
+| Once the pull request has been approved, to to the Code tab, and click on `Releases` on the right sidebar ||
+| Click on `Draft new release` ||
+| Bounce over to slack and click on the `+` button. Select `Request a deploy` ||
+| Fill out the form, click submit, and someone from the Dev team will deploy. Use the tag you created in the release. ||
