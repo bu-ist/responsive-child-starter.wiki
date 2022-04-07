@@ -103,8 +103,11 @@ Interactive Design uses a simplified version of Git Flow. The diagram above prov
 
 | Step  | Screenshot |
 | ------------- | ------------- |
-| Create a Pull request from `develop` to `main` | |
-| Once the pull request has been approved, to to the Code tab, and click on `Releases` on the right sidebar ||
-| Click on `Draft new release` ||
-| Bounce over to slack and click on the `+` button. Select `Request a deploy` ||
-| Fill out the form, click submit, and someone from the Dev team will deploy. Use the tag you created in the release. ||
+| Update `CHANGELOG.md`, bumping up the version number to the next minor version number. | For Example, if the previous feature version is `0.1.4`, this version number will be `0.2.0`. |
+| Update `package.json` with the same version number.  Run `grunt version && grunt build`.  Commit and push the changes to `develop`. | **NOTE: This is the only time that a commit should be directly applied to the develop branch.** |
+| Create a Pull request from `develop` to `main` | ![PR Compare](https://user-images.githubusercontent.com/593434/162248632-59b8a415-c2b1-4be5-88e6-f9a0e6df4b05.png) |
+| Once the pull request has been approved, to to the Code tab, and click on `Releases` on the right sidebar.  Click on `Draft new release` | ![Draft New Release](https://user-images.githubusercontent.com/593434/162248811-cb1c5f57-f110-4c74-a8ec-134a10c37ac9.png) |
+| Follow the steps. | ![Creating a Release](https://user-images.githubusercontent.com/593434/162249196-5416f348-e40c-41c8-a60a-c39f7848f56e.png) [Larger View](https://user-images.githubusercontent.com/593434/162249196-5416f348-e40c-41c8-a60a-c39f7848f56e.png)  |
+| Bounce over to slack and click on the `+` button. Select `Request a deploy` | ![Request a Deploy](https://user-images.githubusercontent.com/593434/162249293-68e4f473-fac0-4db8-969d-25d61ec9a180.png) |
+| Fill out the form, click submit, and someone from the Dev team will deploy. Use the tag you created in the release. | ![Request a Deploy form](https://user-images.githubusercontent.com/593434/162249431-77e84160-14e4-4aa8-b9a0-62b87b3be4bd.png) |
+
