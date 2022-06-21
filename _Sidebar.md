@@ -6,7 +6,7 @@
 - [Import Labels](https://github.com/bu-ist/responsive-child-starter/wiki/Import-Labels)
 
 ### Our Process
-- [Github Labels](https://github.com/bu-ist/coding-standards/tree/main/labels)
+- [Github Labels (in BU Coding Standards)](https://github.com/bu-ist/coding-standards/tree/main/labels)
 - [Github Issues](https://github.com/bu-ist/responsive-child-starter/wiki/Best-Practices:-Github-Issues)
 - [Github Milestones](https://github.com/bu-ist/responsive-child-starter/wiki/Best-Practices:-Github-Milestones)
 - [Github Projects](https://github.com/bu-ist/responsive-child-starter/wiki/Best-Practices:-Github-Projects)
