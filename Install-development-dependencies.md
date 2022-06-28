@@ -11,6 +11,16 @@ This step only needs to be done **One Time**, regardless of how many new child-t
 npm install -g grunt-cli
 ```
 
+Then, install `nvm` by running the following:
+
+```bash
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.1/install.sh | bash
+```
+
+Verify that `nvm` works by running `nvm --help`.
+
+If you see an error message, loop in a developer and let them know you were following the instructions here. Developers, this was based on [these instructions](https://github.com/nvm-sh/nvm#installing-and-updating).
+
 ### Each time you create a new theme
 
 This next step should be done **every time you create or work on a new theme**.
