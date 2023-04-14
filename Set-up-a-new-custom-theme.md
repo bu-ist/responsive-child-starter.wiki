@@ -39,7 +39,7 @@ In your new repository, you will need to update the theme metadata so that it ma
 - [ ] Ensure `package.json` is filled out accurately (`name`, `version`, `description`, `contributors`, `repository`)
 - [ ] Ensure your `css-dev/style.scss` is filled out accurately (`Theme Name`, `Description`, `Version`)
 - [ ] Update `potFilename` from `responsive-child-starter.pot` to `theme-name.pot` in `Gruntfile.js`.
-- [ ] Update `textdomain:` from `responsive-child-starter` to `theme-name` in `Gruntfile.js`.
+- [ ] Update `textdomain:` from `responsive-child-starter` to `theme-name` in `Gruntfile.js` (Not needed for Responsive Child Starter 3x).
 - [ ] Update the README.md file to add any missing information
 - [ ] Add a `screenshot.png` to help identify your theme under Appearance > Themes
 - [ ] Run `grunt build` to compile your Sass and Javascript files
